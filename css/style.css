@@ -63,7 +63,13 @@ a:hover {
 }
 
 #tofu-foto {
-    width: 35em;
+    width: 85%;
+    max-width: 17em; /* about as wide as the caption on one line */
+    margin: 1.5em auto;
+}
+
+#tofu-foto figcaption {
+    margin-left: 0.5em;
 }
 
 #tofu-foto .figure-number {
